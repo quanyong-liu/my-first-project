@@ -21,3 +21,4 @@ There is no prior Git history, so establish clarity by using concise, imperative
 
 ## Security & Configuration Tips
 Do not commit secrets—use `.env.local` for local overrides and keep environment-specific values in your deployment platform. When adding new external services, document the required env vars in a Markdown file (e.g., `docs/env.md`) so reviewers know what to set.
+使用中文进行描述

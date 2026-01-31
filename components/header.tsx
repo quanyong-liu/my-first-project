@@ -29,8 +29,13 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Button variant="ghost" size="sm" className="hidden sm:inline-flex">
-            Sign In
+          <Button
+            asChild
+            variant="ghost"
+            size="sm"
+            className="hidden sm:inline-flex"
+          >
+            <Link href="/api/auth/google">Sign In</Link>
           </Button>
           <Button size="sm" className="bg-banana text-banana-foreground hover:bg-banana/90">
             Get Started
